@@ -6,3 +6,4 @@
 
 PRODUCT_PACKAGES += oplus-fwk
 PRODUCT_BOOT_JARS += oplus-fwk
+PRODUCT_HIDDENAPI_STUBS += oplus-fwk.stubs

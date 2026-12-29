@@ -13,3 +13,13 @@ java_library {
         "src/**/*.java",
     ],
 }
+
+java_library {
+    name: "oplus-fwk.stubs",
+    compile_dex: true,
+
+    srcs: [
+        "src/**/*.aidl",
+        "src/**/*.java",
+    ],
+}
